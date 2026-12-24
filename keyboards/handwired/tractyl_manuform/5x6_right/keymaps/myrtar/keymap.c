@@ -19,7 +19,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 				 KC_HOME, KC_END,                      KC_ENT, 
 				 KC_BSPC, KC_LALT,                     KC_LGUI, KC_DEL
 	),
-	[1] = LAYOUT_5x6_right(
+	[1] = LAYOUT_5x6_right(\
 	KC_GRV, KC_EXLM, KC_AT, KC_HASH, KC_DLR, KC_PERC,        KC_CIRC, KC_AMPR, KC_ASTR, KC_LPRN, KC_RPRN, KC_TRNS, 
 	KC_TRNS, KC_HOME, KC_PGUP, KC_PGDN, KC_END, KC_LBRC,     KC_RBRC, KC_P7, KC_P8, KC_P9, KC_TRNS, KC_PLUS,
 	KC_TRNS, KC_LEFT, KC_UP, KC_DOWN, KC_RGHT, KC_LPRN,      KC_RPRN, KC_P4, KC_P5, KC_P6, KC_EQL, KC_TRNS, 

@@ -1,0 +1,57 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"clangd.path": "${userHome}/.local/bin/clangd",
+		"clangd.arguments": [
+			"--compile-commands-dir=${workspaceFolder}/qmk_firmware",
+			"--query-driver=${userHome}/.local/share/qmk-tools/toolchain/bin/avr-*",
+			"--header-insertion=never"
+		],
+		"files.associations": {
+			"*.h": "c"
+		},
+		"search.exclude": {
+			"qmk_firmware/keyboards": true,
+			"qmk_firmware/.build": true
+		},
+		"files.watcherExclude": {
+			"**/qmk_firmware/**": true
+		}
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "QMK: build",
+				"type": "shell",
+				"command": "./qmk.sh build",
+				"group": {
+					"kind": "build",
+					"isDefault": true
+				},
+				"problemMatcher": []
+			},
+			{
+				"label": "QMK: refresh code index",
+				"type": "shell",
+				"command": "./qmk.sh compiledb",
+				"problemMatcher": []
+			},
+			{
+				"label": "QMK: flash (waits for bootloader)",
+				"type": "shell",
+				"command": "./qmk.sh flash",
+				"problemMatcher": []
+			}
+		]
+	},
+	"extensions": {
+		"recommendations": [
+			"llvm-vs-code-extensions.vscode-clangd"
+		]
+	}
+}
